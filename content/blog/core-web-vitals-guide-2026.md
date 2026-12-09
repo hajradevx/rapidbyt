@@ -5,7 +5,9 @@ date: "2026-09-01"
 updatedAt: "2026-11-08"
 readTime: 13
 category: "SEO"
-author: "RapidByt Team"
+author: "Ahmad Raza"
+authorRole: "Web Performance Engineer"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["Core Web Vitals", "LCP", "CLS", "INP", "SEO", "Google ranking"]
 image: "/blog/core-web-vitals-guide-2026.svg"
 ---

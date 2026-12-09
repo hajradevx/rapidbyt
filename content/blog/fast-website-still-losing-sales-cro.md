@@ -5,7 +5,9 @@ date: "2026-11-10"
 updatedAt: "2026-11-08"
 readTime: 16
 category: "Business"
-author: "RapidByt Team"
+author: "Sara Malik"
+authorRole: "SEO & Growth Specialist"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["CRO", "conversion rate", "UX", "trust", "pricing", "checkout", "sales psychology"]
 image: "/blog/fast-site-no-conversions.svg"
 ---

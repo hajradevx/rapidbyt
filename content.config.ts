@@ -1,4 +1,4 @@
-﻿import { defineCollection, defineContentConfig, z } from "@nuxt/content";
+import { defineCollection, defineContentConfig, z } from "@nuxt/content";
 
 export default defineContentConfig({
   collections: {
@@ -13,6 +13,8 @@ export default defineContentConfig({
         readTime: z.number(),
         category: z.string(),
         author: z.string().optional(),
+        authorRole: z.string().optional(),
+        authorUrl: z.string().optional(),
         tags: z.array(z.string()).optional(),
         image: z.string().optional(),
       }),

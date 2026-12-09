@@ -5,7 +5,9 @@ date: "2026-11-01"
 updatedAt: "2026-11-08"
 readTime: 14
 category: "Security"
-author: "RapidByt Team"
+author: "Ahmad Raza"
+authorRole: "Web Performance Engineer"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["website down", "downtime", "hosting", "uptime monitoring", "server error", "502", "503"]
 image: "/blog/website-down.svg"
 ---

@@ -5,7 +5,9 @@ date: "2026-10-15"
 updatedAt: "2026-11-08"
 readTime: 14
 category: "Development"
-author: "RapidByt Team"
+author: "Ahmad Raza"
+authorRole: "Web Performance Engineer"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["Nuxt", "Cloudflare Workers", "D1 database", "wrangler", "NuxtHub", "deployment", "bindings"]
 image: "/blog/nuxt-cloudflare-d1-debug.svg"
 ---

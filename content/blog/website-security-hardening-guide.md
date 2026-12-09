@@ -5,7 +5,9 @@ date: "2026-09-28"
 updatedAt: "2026-11-08"
 readTime: 17
 category: "Security"
-author: "RapidByt Team"
+author: "Ahmad Raza"
+authorRole: "Web Performance Engineer"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["website hacked", "security", "malware", "WordPress security", "SSL", "firewall"]
 image: "/blog/website-security.svg"
 ---

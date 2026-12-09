@@ -5,7 +5,9 @@ date: "2026-10-11"
 updatedAt: "2026-11-08"
 readTime: 16
 category: "SEO"
-author: "RapidByt Team"
+author: "Sara Malik"
+authorRole: "SEO & Growth Specialist"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["Google My Business", "local SEO", "Google Maps", "GMB optimization", "local search"]
 image: "/blog/google-my-business-seo.svg"
 ---

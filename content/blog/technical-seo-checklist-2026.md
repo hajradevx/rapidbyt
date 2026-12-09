@@ -5,7 +5,9 @@ date: "2026-09-15"
 updatedAt: "2026-11-08"
 readTime: 14
 category: "SEO"
-author: "RapidByt Team"
+author: "Sara Malik"
+authorRole: "SEO & Growth Specialist"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["technical SEO", "SEO checklist", "structured data", "crawlability", "rankings"]
 image: "/blog/technical-seo-checklist.svg"
 ---

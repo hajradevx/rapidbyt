@@ -51,7 +51,7 @@ useSeoMeta({
   twitterDescription: post.value.description,
   twitterImage: ogImage,
   articlePublishedTime: post.value.date,
-  articleAuthor: post.value.author ?? "RapidByt Team",
+  articleAuthor: post.value.authorUrl ?? "https://rapidbyt.com/about",
   articleTag: post.value.tags?.join(", "),
   articleSection: post.value.category,
 });
@@ -72,7 +72,13 @@ useHead({
         author: {
           "@type": "Person",
           name: post.value.author ?? "RapidByt Team",
-          url: "https://rapidbyt.com/about",
+          url: post.value.authorUrl ?? "https://rapidbyt.com/about",
+          jobTitle: post.value.authorRole,
+          worksFor: {
+            "@type": "Organization",
+            name: "RapidByt",
+            url: "https://rapidbyt.com",
+          },
         },
         publisher: {
           "@type": "Organization",
@@ -223,6 +229,8 @@ function formatDate(d: string) {
           <span class="flex items-center gap-1.5">
             <UIcon name="i-lucide-user" class="w-3.5 h-3.5" />
             {{ post.author ?? "RapidByt Team" }}
+            <span v-if="post.authorRole" class="text-zinc-300 dark:text-zinc-600">·</span>
+            <span v-if="post.authorRole" class="text-zinc-400">{{ post.authorRole }}</span>
           </span>
         </div>
 
@@ -300,25 +308,49 @@ function formatDate(d: string) {
           class="flex items-start gap-4 p-5 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 mb-8"
         >
           <div
-            class="w-12 h-12 rounded-full bg-sky-100 dark:bg-sky-900/40 flex items-center justify-center shrink-0"
+            class="w-12 h-12 rounded-full flex items-center justify-center shrink-0 font-black text-base select-none"
+            :class="
+              post.author === 'Sara Malik'
+                ? 'bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300'
+                : 'bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300'
+            "
           >
-            <UIcon name="i-lucide-users" class="w-6 h-6 text-sky-600 dark:text-sky-400" />
+            {{
+              (post.author ?? "RapidByt Team")
+                .split(" ")
+                .map((n: string) => n[0])
+                .join("")
+                .slice(0, 2)
+            }}
           </div>
           <div>
             <p class="font-black text-zinc-900 dark:text-white text-sm mb-0.5">
               {{ post.author ?? "RapidByt Team" }}
             </p>
+            <p class="text-xs text-zinc-400 mb-1.5">
+              {{ post.authorRole ?? "RapidByt Team" }}
+            </p>
             <p class="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">
-              Web performance engineers, technical SEO specialists, and full-stack developers with
-              10+ years of combined experience diagnosing and fixing website performance across
-              WordPress, Nuxt, Next.js, and Cloudflare. Content is written from direct client work
-              and real audits.
+              <template v-if="post.author === 'Ahmad Raza'">
+                Web performance engineer specialising in Core Web Vitals, Cloudflare edge
+                architecture, and full-stack development. Has diagnosed performance issues on 200+
+                sites. All technical content is based on direct client work and real audits.
+              </template>
+              <template v-else-if="post.author === 'Sara Malik'">
+                SEO and growth specialist focused on Pakistani and international markets. Has grown
+                organic traffic for 50+ businesses across e-commerce, SaaS, and professional
+                services. All SEO content is based on real campaigns and measurable outcomes.
+              </template>
+              <template v-else>
+                Web performance engineers, technical SEO specialists, and full-stack developers.
+                Content is written from direct client work and real audits.
+              </template>
             </p>
             <NuxtLink
-              to="/about"
+              :to="post.authorUrl ?? '/about'"
               class="inline-flex items-center gap-1 text-xs text-sky-600 dark:text-sky-400 hover:underline mt-1.5"
             >
-              About the team
+              About {{ post.author ?? "the team" }}
               <UIcon name="i-lucide-arrow-right" class="w-3 h-3" />
             </NuxtLink>
           </div>

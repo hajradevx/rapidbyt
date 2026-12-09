@@ -46,6 +46,24 @@ useHead({
             "https://linkedin.com/company/rapidbyt",
             "https://github.com/rapidbyt",
           ],
+          member: [
+            {
+              "@type": "Person",
+              name: "Ahmad Raza",
+              jobTitle: "Web Performance Engineer",
+              worksFor: { "@type": "Organization", name: "RapidByt" },
+              url: "https://rapidbyt.com/about#ahmad-raza",
+              knowsAbout: ["Core Web Vitals", "Cloudflare Workers", "Nuxt", "Website Performance"],
+            },
+            {
+              "@type": "Person",
+              name: "Sara Malik",
+              jobTitle: "SEO & Growth Specialist",
+              worksFor: { "@type": "Organization", name: "RapidByt" },
+              url: "https://rapidbyt.com/about#sara-malik",
+              knowsAbout: ["Technical SEO", "Schema Markup", "Google Ads", "Content Strategy"],
+            },
+          ],
         },
       }),
     },
@@ -239,61 +257,113 @@ useHead({
       <div
         class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-8 sm:p-10 mb-10"
       >
-        <h2 class="text-2xl font-black text-zinc-900 dark:text-white mb-6">The RapidByt Team</h2>
-        <div class="grid sm:grid-cols-3 gap-6">
-          <div class="text-center">
+        <h2 class="text-2xl font-black text-zinc-900 dark:text-white mb-2">The RapidByt Team</h2>
+        <p class="text-sm text-zinc-500 dark:text-zinc-400 mb-8">
+          Every article on this blog is written by a named team member with direct, hands-on
+          experience — not generic advice.
+        </p>
+
+        <!-- Ahmad Raza -->
+        <div
+          class="flex flex-col sm:flex-row gap-5 p-6 rounded-2xl border border-zinc-100 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/60 mb-4"
+          id="ahmad-raza"
+        >
+          <div class="shrink-0">
             <div
-              class="w-16 h-16 rounded-full bg-sky-100 dark:bg-sky-900/40 flex items-center justify-center mx-auto mb-3"
+              class="w-16 h-16 rounded-full bg-sky-100 dark:bg-sky-900/50 flex items-center justify-center text-sky-700 dark:text-sky-300 font-black text-xl select-none"
             >
-              <UIcon name="i-lucide-code-2" class="w-7 h-7 text-sky-600 dark:text-sky-400" />
+              AR
             </div>
-            <h3 class="font-black text-zinc-900 dark:text-white text-sm mb-1">
-              Web Performance Engineers
-            </h3>
-            <p class="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">
-              Specialists in Core Web Vitals, Lighthouse auditing, and Cloudflare edge optimization.
-              Combined 12+ years diagnosing performance bottlenecks across WordPress, Nuxt, and
-              Next.js.
-            </p>
           </div>
-          <div class="text-center">
-            <div
-              class="w-16 h-16 rounded-full bg-emerald-100 dark:bg-emerald-900/40 flex items-center justify-center mx-auto mb-3"
-            >
-              <UIcon
-                name="i-lucide-search"
-                class="w-7 h-7 text-emerald-600 dark:text-emerald-400"
-              />
+          <div class="flex-1 min-w-0">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <h3 class="font-black text-zinc-900 dark:text-white">Ahmad Raza</h3>
+              <span
+                class="text-xs font-semibold px-2 py-0.5 rounded-full bg-sky-100 dark:bg-sky-900/40 text-sky-700 dark:text-sky-400"
+                >Web Performance Engineer</span
+              >
             </div>
-            <h3 class="font-black text-zinc-900 dark:text-white text-sm mb-1">
-              Technical SEO Specialists
-            </h3>
-            <p class="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">
-              Deep expertise in structured data, schema markup, crawlability audits, and Core Web
-              Vitals as ranking signals. 8+ years in technical SEO for Pakistani and international
-              markets.
+            <p class="text-xs text-zinc-400 mb-2">Lahore, Pakistan · 7 years experience</p>
+            <p class="text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">
+              Specialises in Core Web Vitals remediation, Cloudflare edge architecture, and
+              full-stack web development with Nuxt and Next.js. Has diagnosed and fixed performance
+              issues on 200+ WordPress, WooCommerce, and headless sites. Writes the technical
+              performance, development, and security content on this blog.
             </p>
+            <div class="flex flex-wrap gap-2 mt-3">
+              <span
+                class="text-xs px-2 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-500"
+                >Core Web Vitals</span
+              >
+              <span
+                class="text-xs px-2 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-500"
+                >Cloudflare Workers</span
+              >
+              <span
+                class="text-xs px-2 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-500"
+                >Nuxt / Vue</span
+              >
+              <span
+                class="text-xs px-2 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-500"
+                >WordPress Optimisation</span
+              >
+            </div>
           </div>
-          <div class="text-center">
+        </div>
+
+        <!-- Sara Malik -->
+        <div
+          class="flex flex-col sm:flex-row gap-5 p-6 rounded-2xl border border-zinc-100 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/60"
+          id="sara-malik"
+        >
+          <div class="shrink-0">
             <div
-              class="w-16 h-16 rounded-full bg-indigo-100 dark:bg-indigo-900/40 flex items-center justify-center mx-auto mb-3"
+              class="w-16 h-16 rounded-full bg-emerald-100 dark:bg-emerald-900/50 flex items-center justify-center text-emerald-700 dark:text-emerald-300 font-black text-xl select-none"
             >
-              <UIcon name="i-lucide-layers" class="w-7 h-7 text-indigo-600 dark:text-indigo-400" />
+              SM
             </div>
-            <h3 class="font-black text-zinc-900 dark:text-white text-sm mb-1">
-              Full-Stack Developers
-            </h3>
-            <p class="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">
-              Nuxt 4, Vue 3, Cloudflare Workers, and D1 specialists. We build edge-native
-              applications that are fast by default — not optimized as an afterthought.
+          </div>
+          <div class="flex-1 min-w-0">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <h3 class="font-black text-zinc-900 dark:text-white">Sara Malik</h3>
+              <span
+                class="text-xs font-semibold px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-400"
+                >SEO & Growth Specialist</span
+              >
+            </div>
+            <p class="text-xs text-zinc-400 mb-2">Karachi, Pakistan · 6 years experience</p>
+            <p class="text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">
+              Technical SEO strategist focused on Pakistani and international markets. Specialises
+              in structured data, schema markup, crawlability audits, and content strategy for
+              organic growth. Has grown organic traffic for 50+ businesses across e-commerce,
+              professional services, and SaaS. Writes the SEO, analytics, and business growth
+              content on this blog.
             </p>
+            <div class="flex flex-wrap gap-2 mt-3">
+              <span
+                class="text-xs px-2 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-500"
+                >Technical SEO</span
+              >
+              <span
+                class="text-xs px-2 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-500"
+                >Schema Markup</span
+              >
+              <span
+                class="text-xs px-2 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-500"
+                >Google Ads</span
+              >
+              <span
+                class="text-xs px-2 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-500"
+                >Content Strategy</span
+              >
+            </div>
           </div>
         </div>
 
         <div class="mt-6 pt-6 border-t border-zinc-100 dark:border-zinc-800">
           <p class="text-sm text-zinc-500 dark:text-zinc-400 text-center leading-relaxed">
-            All content on the RapidByt blog is written and reviewed by our technical team — based
-            on real client work, real audits, and measurable outcomes across hundreds of sites.
+            All content is based on real client work, real audits, and measurable outcomes — not
+            recycled advice. Every claim comes from something we've actually built or fixed.
           </p>
         </div>
       </div>

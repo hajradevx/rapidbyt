@@ -5,7 +5,9 @@ date: "2026-10-03"
 updatedAt: "2026-11-08"
 readTime: 16
 category: "Business"
-author: "RapidByt Team"
+author: "Sara Malik"
+authorRole: "SEO & Growth Specialist"
+authorUrl: "https://rapidbyt.com/about"
 tags:
   [
     "Google Ads vs Facebook Ads",

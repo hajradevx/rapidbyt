@@ -5,7 +5,9 @@ date: "2026-10-04"
 updatedAt: "2026-11-08"
 readTime: 16
 category: "SEO"
-author: "RapidByt Team"
+author: "Sara Malik"
+authorRole: "SEO & Growth Specialist"
+authorUrl: "https://rapidbyt.com/about"
 tags:
   [
     "ChatGPT SEO",

@@ -5,7 +5,9 @@ date: "2026-11-03"
 updatedAt: "2026-11-08"
 readTime: 16
 category: "Business"
-author: "RapidByt Team"
+author: "Ahmad Raza"
+authorRole: "Web Performance Engineer"
+authorUrl: "https://rapidbyt.com/about"
 tags:
   ["Google Analytics", "GA4", "analytics not working", "tracking", "conversions", "data accuracy"]
 image: "/blog/google-analytics-not-working.svg"

@@ -5,7 +5,9 @@ date: "2026-09-20"
 updatedAt: "2026-11-08"
 readTime: 14
 category: "SEO"
-author: "RapidByt Team"
+author: "Sara Malik"
+authorRole: "SEO & Growth Specialist"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["google indexing", "not on google", "SEO", "crawling", "Search Console"]
 image: "/blog/website-not-on-google.svg"
 ---

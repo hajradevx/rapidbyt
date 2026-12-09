@@ -5,7 +5,9 @@ date: "2026-09-25"
 updatedAt: "2026-11-08"
 readTime: 15
 category: "Performance"
-author: "RapidByt Team"
+author: "Ahmad Raza"
+authorRole: "Web Performance Engineer"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["bounce rate", "conversion rate", "user experience", "page speed", "CRO"]
 image: "/blog/bounce-rate-fixes.svg"
 ---
