@@ -5,7 +5,9 @@ date: "2026-10-25"
 updatedAt: "2026-11-08"
 readTime: 18
 category: "SEO"
-author: "RapidByt Team"
+author: "Sara Malik"
+authorRole: "SEO & Growth Specialist"
+authorUrl: "https://rapidbyt.com/about"
 tags:
   [
     "competitor SEO",

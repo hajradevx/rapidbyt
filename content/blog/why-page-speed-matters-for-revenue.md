@@ -5,7 +5,9 @@ date: "2026-08-10"
 updatedAt: "2026-11-08"
 readTime: 14
 category: "Performance"
-author: "RapidByt Team"
+author: "Ahmad Raza"
+authorRole: "Web Performance Engineer"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["page speed", "conversion rate", "Core Web Vitals", "revenue"]
 image: "/blog/why-page-speed-matters-for-revenue.svg"
 ---

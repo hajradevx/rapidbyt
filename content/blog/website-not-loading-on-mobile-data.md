@@ -5,7 +5,9 @@ date: "2026-10-12"
 updatedAt: "2026-11-08"
 readTime: 10
 category: "Performance"
-author: "RapidByt Team"
+author: "Ahmad Raza"
+authorRole: "Web Performance Engineer"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["mobile performance", "page speed", "mobile data", "website loading", "Core Web Vitals"]
 image: "/blog/website-not-loading-mobile-data.svg"
 ---

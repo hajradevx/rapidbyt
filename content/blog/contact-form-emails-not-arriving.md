@@ -5,7 +5,9 @@ date: "2026-10-22"
 updatedAt: "2026-11-08"
 readTime: 16
 category: "Business"
-author: "RapidByt Team"
+author: "Ahmad Raza"
+authorRole: "Web Performance Engineer"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["contact form", "email deliverability", "SMTP", "spam filter", "form not working", "leads"]
 image: "/blog/contact-form-not-working.svg"
 ---

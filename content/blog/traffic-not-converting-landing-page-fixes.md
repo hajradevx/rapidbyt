@@ -5,7 +5,9 @@ date: "2026-10-02"
 updatedAt: "2026-11-08"
 readTime: 15
 category: "Business"
-author: "RapidByt Team"
+author: "Sara Malik"
+authorRole: "SEO & Growth Specialist"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["conversion rate", "landing page", "CRO", "sales", "WhatsApp marketing", "lead generation"]
 image: "/blog/traffic-no-conversions.svg"
 ---

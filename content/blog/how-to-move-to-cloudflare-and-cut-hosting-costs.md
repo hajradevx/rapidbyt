@@ -5,7 +5,9 @@ date: "2026-10-08"
 updatedAt: "2026-11-08"
 readTime: 16
 category: "Development"
-author: "RapidByt Team"
+author: "Ahmad Raza"
+authorRole: "Web Performance Engineer"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["Cloudflare", "hosting", "website speed", "CDN", "reduce hosting costs", "migration"]
 image: "/blog/cloudflare-migration.svg"
 ---

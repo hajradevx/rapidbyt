@@ -5,7 +5,9 @@ date: "2026-10-18"
 updatedAt: "2026-11-08"
 readTime: 17
 category: "Business"
-author: "RapidByt Team"
+author: "Sara Malik"
+authorRole: "SEO & Growth Specialist"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["Google Ads", "PPC", "conversion rate", "landing page", "paid traffic", "ROI"]
 image: "/blog/google-ads-not-converting.svg"
 ---

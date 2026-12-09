@@ -5,7 +5,9 @@ date: "2026-10-20"
 updatedAt: "2026-11-08"
 readTime: 8
 category: "Performance"
-author: "RapidByt Team"
+author: "Ahmad Raza"
+authorRole: "Web Performance Engineer"
+authorUrl: "https://rapidbyt.com/about"
 tags: ["mobile responsive", "mobile layout", "CSS", "viewport", "mobile UX", "responsive design"]
 image: "/blog/website-broken-mobile.svg"
 ---

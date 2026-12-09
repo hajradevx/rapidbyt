@@ -5,7 +5,9 @@ date: "2026-10-28"
 updatedAt: "2026-11-08"
 readTime: 15
 category: "Security"
-author: "RapidByt Team"
+author: "Ahmad Raza"
+authorRole: "Web Performance Engineer"
+authorUrl: "https://rapidbyt.com/about"
 tags:
   [
     "SSL certificate",
